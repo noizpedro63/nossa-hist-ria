@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Histórias Que Você Ama ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<div id="barra-progresso"></div>
+    <div id="barra-progresso"></div>
+
+
+
+<div class="overlay">
+    
+<audio id="musica-filmes" loop>
+    <source src="MUSIC/cigana.mp3" type="audio/mpeg">
+</audio>
+
+<button id="playMusic">
+    🎵 Tocar Música
+</button>
+
+    <section class="hero">
+        <h1>❤️ Para Você ❤️</h1>
+
+        <p>
+            Há diversas histórias que você ama.
+        </p>
+
+        <p>
+            Histórias que, de alguma forma, dizem por mim coisas que às vezes não consigo colocar em palavras.
+        </p>
+
+        <p>
+            Histórias que me lembram você.
+            Histórias que me fazem sentir o mesmo que sinto quando estou ao seu lado.
+        </p>
+
+        <p>
+            E talvez seja por isso que eu gosto tanto delas também.
+        </p>
+
+        <span>Role para baixo ↓</span>
+    </section>
+
+    <section class="momento">
+        <h2>🚗 Velozes e Furiosos 6</h2>
+
+        <img class="gif-filme"
+          src="assets/filmes/velozes6.gif.gif">
+        <div class="frase">
+            <p>"Não importa onde você esteja, se a 1 km de distância ou do outro lado do mundo, você sempre estará comigo e sempre será meu irmão."</p>
+
+            <br>
+
+            <p>"Se você morrer, eu morro."</p>
+        </div>
+    </section>
+
+    <section class="momento">
+        <h2>🚗 Velozes e Furiosos 7</h2>
+
+        <img class="gif-filme"
+          src="assets/filmes/velozes7.gif.gif">
+
+        <div class="frase">
+            <p>
+                "Temos a eternidade nesse momento. Você nunca mais vai ficar sozinha.
+                Eu prometo que aonde você for, eu vou."
+            </p>
+
+            <br>
+
+            <p>
+                "Se você correr, eu corro.
+                Você luta, eu luto.
+                E se você morrer antes de mim,
+                eu morro com você."
+            </p>
+        </div>
+    </section>
+
+    <section class="momento">
+        <h2>🔪 Pânico</h2>
+
+        <img class="gif-filme"
+           src="assets/filmes/panico.gif.gif">
+        <div class="frase">
+            <p>
+                "Eu faria que nem o Ghostface.
+                Mataria cada pessoa que deseja você,
+                só para que sobre somente a mim que te ama
+                e que tenha apenas eu que te deseje."
+            </p>
+        </div>
+    </section>
+
+    <section class="especial">
+
+        <h2>❤️</h2>
+
+        <div class="mensagem-final">
+
+            <p>Existem muitas histórias que eu amo.</p>
+
+            <br>
+
+            <p>Algumas me fizeram rir.</p>
+
+            <p>Outras me fizeram chorar.</p>
+
+            <p>E várias delas me lembram você.</p>
+
+            <br>
+
+            <p>Mas a história que eu mais gosto...</p>
+
+            <br>
+
+            <h2>É a nossa. ❤️</h2>
+
+        </div>
+
+        <br><br>
+
+        <a href="historia.html"
+        class="botao-avancar"
+           id="btnHistoria">
+
+    Começar Nossa História ❤️
+
+</a>
+
+    </section>
+
+</div>
+
+<script>
+
+const musica = document.getElementById("musica-filmes");
+const botao = document.getElementById("playMusic");
+
+botao.addEventListener("click", () => {
+
+    musica.volume = 0.3;
+
+    musica.play();
+
+    botao.innerHTML = "❤️ Música Tocando ❤️";
+
+});
+
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
